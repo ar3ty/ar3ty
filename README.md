@@ -3,7 +3,7 @@
 #### Backend developer with scientific background
 
 - 👷🏼‍♂️ I’m currently co-developing **[Fireball](https://github.com/CatSprite-dev/fireball)** — an investment analysis tool powered by T‑INVEST‑API that helps people track their portfolios and make smarter investment decisions
-- 🌱 Learning Vue.js to expand my full-stack capabilities
+- 🌱 Learning Vue.js due to the sudden necessity to expand my full-stack capabilities
 - 👯 Looking to collaborate on interesting projects in **fintech services**, **observability utilities**, and **search engines**
 - 💻 **Languages:** ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
